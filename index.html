@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Diploma Question Paper Hub</title>
+<style>
+/* Neon glow effect for PDF cards */
+.card{
+background:white;
+width:220px;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+text-align:center;
+transition:0.4s;
+border:2px solid transparent;
+}
+
+/* Neon light on hover */
+.card:hover{
+transform:translateY(-5px) scale(1.03);
+box-shadow:
+0 0 10px #00ffcc,
+0 0 20px #00ffcc,
+0 0 40px #00ffcc,
+0 0 80px #00ffcc;
+border:2px solid #00ffcc;
+}
+
+/* Neon button effect */
+.card a{
+background:#00ffcc;
+color:black;
+padding:10px;
+text-decoration:none;
+display:inline-block;
+margin-top:10px;
+border-radius:5px;
+font-weight:bold;
+box-shadow:0 0 5px #00ffcc,0 0 10px #00ffcc;
+transition:0.3s;
+}
+
+
+.card a:hover{
+background:#00e6b8;
+box-shadow:
+0 0 10px #00ffcc,
+0 0 20px #00ffcc,
+0 0 40px #00ffcc;
+}
+body{font-family:Arial;margin:0;background:#f2f2f2;}
+.container{display:flex;justify-content:center;align-items:center;height:100vh;}
+.box{background:white;padding:30px;box-shadow:0 0 10px gray;border-radius:10px;text-align:center;}
+.box input{padding:10px;margin:10px;width:200px;}
+.box button{padding:10px 20px;background:black;color:white;border:none;cursor:pointer;}
+#site{display:none;}
+nav{background:black;color:white;padding:15px;text-align:center;font-size:22px;}
+.search{text-align:center;margin:20px;}
+.search input{padding:10px;width:60%;font-size:16px;}
+.container-card{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;padding:20px;}
+.card{background:white;width:220px;padding:20px;border-radius:10px;box-shadow:0 0 10px rgba(0,0,0,0.2);text-align:center;}
+.card a{background:green;color:white;padding:10px;text-decoration:none;display:inline-block;margin-top:10px;border-radius:5px;}
+.card:hover { transform: translateY(-5px); box-shadow: 0 0 15px rgba(0,0,0,0.3); transition:0.3s; }
+.profile{background:#eee;padding:15px;margin:10px;border-radius:10px;text-align:center;}
+footer{background:#000;color:white;text-align:center;padding:15px;margin-top:20px;border-radius:10px;}
+</style>
+</head>
+<body>
+
+
+
+<div class="search" style="text-align:center; margin:20px;">
+  <input type="text" id="commonSearch" placeholder="subject code.( scroll)" onkeyup="searchAllPapers()" 
+         style="padding:12px; width:60%; font-size:16px; border-radius:25px; border:1px solid #ccc;">
+  <p id="noResultsAll" style="display:none; color:red; margin-top:10px;">काहीही सापडले नाही.</p>
+</div>
+<!-- Applied Mathematics -->
+<h2 style="text-align:center;">First Year – Semester 2</h2>
+<h3 style="text-align:center;">Applied Mathematics (All Departments)</h3>
+<div class="container-card" id="papers">
+<div class="card"><h4>Applied Maths(AMS)-312301 Paper 1</h4><p>Summer 25</p><a href="https://drive.google.com/uc?export=download&id=1kGG0QU378hZ9ZbHXty10pg5jTU0xNL9f">Download</a></div>
+<div class="card"><h4>Applied Maths(AMS)-312301 Paper 2</h4><p>Winter 24</p><a href="https://drive.google.com/uc?export=download&id=1COlStucq42jVlemR4-MseTHYVPG-yEpY">Download</a></div>
+<div class="card"><h4>Applied Maths(AMS)-312301 Paper 3</h4><p>Summer 24</p><a href="https://drive.google.com/uc?export=download&id=1ygtwuILOWykUUsrZG5rDEPPCDL6xhd2L">Download</a></div>
+<div class="card"><h4>Applied Maths (AMS)-312301 Paper 4</h4><p>Winter 23</p><a href="https://drive.google.com/uc?export=download&id=1GjwkodywQiHivW1CtcQ1GyZXHH6k7qaj">Download</a></div>
+<div class="card"><h4>Applied Maths(AMS)- 312301 Paper 5</h4><p>Summer 23</p><a href="https://drive.google.com/uc?export=download&id=1ypr-FLKfVTlvEyb6uD1UUq_qXd_5_Szf">Download</a></div>
+<div class="card"><h4>Applied Maths (AMS)-312301 Paper 6</h4><p>Winter 22</p><a href="https://drive.google.com/uc?export=download&id=1FzghkVWA6tGw9ZNXeYKhoIo8VSA4zo8W">Download</a></div>
+<div class="card"><h4>Applied Maths(AMS) 312301 Paper 7</h4><p>Winter 19</p><a href="https://drive.google.com/uc?export=download&id=11BB19fLZy1mnQA1WSijiN5rdbBxUVAMF">Download</a></div>
+<div class="card"><h4>Applied Maths(AMS) 312301 Paper 8</h4><p>Winter 18</p><a href="https://drive.google.com/uc?export=download&id=1e_TimPdfEeovDaq80Yrw_V-9PZBziHGR">Download</a></div>
+<div class="card"><h4>Applied Maths (AMS) 312301 Paper 9</h4><p>Summer 22</p><a href="https://drive.google.com/uc?export=download&id=1aPSFzvhrG-4YQZTp4YmyQDKJginW6-Z2">Download</a></div>
+<div class="card"><h4>Applied Maths (AMS) 312301Paper 10</h4><p>Summer 19</p><a href="https://drive.google.com/uc?export=download&id=1GrEtfxaEXj08MBJBTFTj3upUPNadqX-C">Download</a></div>
+<div class="card"><h4>Applied Maths(AMS) 312301 Paper 11</h4><p>Summer 18</p><a href="https://drive.google.com/uc?export=download&id=1BhS4_9wYhT3bbmriZKiiBzsb5adxoXcm">Download</a></div>
+</div>
+
+<!-- Programming in C -->
+<h2 style="text-align:center;">First Year – Semester 2</h2>
+<h3 style="text-align:center;">Programming in C (With Answers)(Only AI,AN,CW)</h3>
+<div class="container-card" id="cPapers">
+  <div class="card"><h4>PIC (312303) Paper 1</h4><p>Winter 22</p><a href="https://drive.google.com/uc?export=download&id=1AOkpcvL0ZrF1YrvRkBZ6P2viGLG0nBCC">Download</a></div>
+  <div class="card"><h4>PIC (312303) Paper 2</h4><p>Winter 23</p><a href="https://drive.google.com/uc?export=download&id=1SgN_vrXbBUZyyEhC4aFlUJTr0pHGtdBH">Download</a></div>
+  <div class="card"><h4>PIC (312303) Paper 3</h4><p>Summer 23</p><a href="https://drive.google.com/uc?export=download&id=1nE_1HCustFAQbKYNPRt8zMyx6SXJEYHe">Download</a></div>
+  <div class="card"><h4>PIC (312303) Paper 4</h4><p>Summer 19</p><a href="https://drive.google.com/uc?export=download&id=1JpjKMdgxMT1tWkv_ipU5Rp5nkyrcymX-">Download</a></div>
+  <div class="card"><h4>PIC (312303) Paper 5</h4><p>Winter 19</p><a href="https://drive.google.com/uc?export=download&id=1CwD6VuJ7Tg8Udo0Lj8ODe8NMqVTGUozu">Download</a></div>
+  <div class="card"><h4>PIC (312303) Paper 6</h4><p>Summer 18</p><a href="https://drive.google.com/uc?export=download&id=1g5XKBWAIzASyc_aHZ8Bp_30N5gqkhICU">Download</a></div>
+  <div class="card"><h4>PIC (312303) Paper 7</h4><p>Winter 18</p><a href="https://drive.google.com/uc?export=download&id=1YiLoiVORvljStdDSDcMr195ymgrubwnF">Download</a></div>
+</div>
+
+<!-- Basic Mathematics Papers -->
+<h2 style="text-align:center;">First Year – Semester 1</h2>
+<h3 style="text-align:center;">Basic Mathematics (BMS) – All Department </h3>
+<div class="container-card" id="bmsPapers">
+  <div class="card"><h4>Basic Mathematics (BMS)- 311302 Paper 1</h4><p>Winter 23</p><a href="https://drive.google.com/uc?export=download&id=1R2HNTrV3A25W1Oa5F3wKyd1Qh6ErjIPS">Download</a></div>
+  <div class="card"><h4>Basic Mathematics (BMS) 311302 Paper 2</h4><p>Winter 22</p><a href="https://drive.google.com/uc?export=download&id=1D-Eg_mdoiIrIRpOTzaaJ-pWJo-PoLygh">Download</a></div>
+  <div class="card"><h4>Basic Mathematics (BMS) 311302 Paper 3</h4><p>Winter 19</p><a href="https://drive.google.com/uc?export=download&id=1jVZigFoiVjZkBUOFl5FspMmxqaPfcGOW">Download</a></div>
+  <div class="card"><h4>Basic Mathematics (BMS) 311302 Paper 4</h4><p>Winter 18</p><a href="https://drive.google.com/uc?export=download&id=1yNTdJqRQS5nMiywtlyx-8voVdMfpf35T">Download</a></div>
+  <div class="card"><h4>Basic Mathematics (BMS) 311302 Paper 5</h4><p>Summer 23</p><a href="https://drive.google.com/uc?export=download&id=1DltwSMUvdClnk1jG4f4E8x89QYXk9MHU">Download</a></div>
+  <div class="card"><h4>Basic Mathematics (BMS) 311302 Paper 6</h4><p>Summer 22</p><a href="https://drive.google.com/uc?export=download&id=13kWM5O6otnXR4qejsHvTq6yCJAXMK3wo">Download</a></div>
+  <div class="card"><h4>Basic Mathematics (BMS) 311302 Paper 7</h4><p>Summer 19</p><a href="https://drive.google.com/uc?export=download&id=1glcLe8Hvt-ka3mRJsla-GcZwcqCj-YEa">Download</a></div>
+  <div class="card"><h4>Basic Mathematics (BMS) 311302 Paper 8</h4><p>Summer 18</p><a href="https://drive.google.com/uc?export=download&id=1WRpE6Ua4ssDlk3zHnudsa6doViakkTTJ">Download</a></div>
+</div>
+<!-- English (Eng) Papers -->
+<h2 style="text-align:center;">First Year – Semester 1</h2>
+<h3 style="text-align:center;">English (Eng) – All Department</h3>
+<div class="container-card" id="engPapers">
+  <div class="card"><h4>English (Eng) 311001 Paper 1</h4><p>Summer 18</p><a href="https://drive.google.com/uc?export=download&id=1ce-57sjAm7tYGdG9KLh9fStu-KcBwmXz">Download</a></div>
+  <div class="card"><h4>English (Eng) 311001 Paper 2</h4><p>Winter 18</p><a href="https://drive.google.com/uc?export=download&id=13VPbw51fSkloXmgT0A5ApNuE1dJl5qV-">Download</a></div>
+  <div class="card"><h4>English (Eng) 311001 Paper 3</h4><p>Summer 19</p><a href="https://drive.google.com/uc?export=download&id=1m-4r6opxpSLrXqtAPrqP6-OX6ePlqdSz">Download</a></div>
+  <div class="card"><h4>English (Eng) 311001 Paper 4</h4><p>Winter 19</p><a href="https://drive.google.com/uc?export=download&id=1hkcsZrqHkQG5zcAFRs3SNA98t_n2u22X">Download</a></div>
+  <div class="card"><h4>English (Eng) 311001 Paper 5</h4><p>Summer 22</p><a href="https://drive.google.com/uc?export=download&id=1-CePY4ZPYmZHGa7Be27qhM7kS1toU54j">Download</a></div>
+  <div class="card"><h4>English (Eng) 311001 Paper 6</h4><p>Winter 22</p><a href="https://drive.google.com/uc?export=download&id=1GCffeNu-BvfJ8vIwqUG5QmZywkrZoTJk">Download</a></div>
+  <div class="card"><h4>English (Eng) 311001 Paper 7</h4><p>Summer 23</p><a href="https://drive.google.com/uc?export=download&id=1bGqzFU7UbUldOTpvb6K9nQ97-XGkuena">Download</a></div>
+  <div class="card"><h4>English (Eng) 311001 Paper 8</h4><p>Winter 23</p><a href="https://drive.google.com/uc?export=download&id=1DCcn0yqluMjTtbkwtKljSTOjDF51ECWD">Download</a></div>
+</div>
+<!-- ELEMENT OF ELECTRONIC (EOE) -->
+<h2 style="text-align:center;">First Year – Semester 2 (EE Only)</h2>
+<h3 style="text-align:center;">ELEMENT OF ELECTRONIC (EOE) - 312309</h3>
+<div class="container-card">
+<div class="card">
+<h4> ELEMENT OF ELECTRONIC (EOE) - 312309 Paper 1</h4>
+<p>Summer 25</p>
+<a href="https://drive.google.com/uc?export=download&id=1w1qsMyITDzxoPdHLTh7jr_t0VZGKeD6J">Download</a>
+</div>
+<div class="card">
+<h4> ELEMENT OF ELECTRONIC (EOE) - 312309 Paper 2</h4>
+<p>Summer 24</p>
+<a href="https://drive.google.com/uc?export=download&id=17J3a5QvER9PWI--s5e-tAneNk4y38t_O">Download</a>
+</div>
+<div class="card">
+<h4> ELEMENT OF ELECTRONIC (EOE) - 312309 Paper 3</h4>
+<p>Winter 24</p>
+<a href="https://drive.google.com/uc?export=download&id=1Z3kn8iQtYJW4MqpsWEZTkXD_cHzE54oK">Download</a>
+</div>
+<div class="card">
+<h4> ELEMENT OF ELECTRONIC (EOE) - 312309 Syllabus</h4>
+<a href="https://drive.google.com/uc?export=download&id=19gLHX3aLU16bmOBLdDltJBzEFoE2oqtD">Download</a>
+</div>
+</div>
+<!-- SURVEYING -->
+<h2 style="text-align:center;">First year - second Semester(CE)</h2>
+<h3 style="text-align:center;">SURVEYING (312339)</h3>
+<div class="container-card">
+<div class="card">
+<h4>SURVEYING Paper 1(312339)</h4>
+<p>Summer 25</p>
+<a href="https://drive.google.com/uc?export=download&id=126bwMrAESwWs4tX-c7rzJAlQJ1qJm_GJ">Download</a>
+</div>
+<div class="card">
+<h4>SURVEYING Paper 2(312339)</h4>
+<p>Winter 24</p>
+<a href="https://drive.google.com/uc?export=download&id=1_bUoAFFo36RUqYo_JRXJWHKffYxhRmzc">Download</a>
+</div>
+<div class="card">
+<h4>SURVEYING Paper 3(312339)</h4>
+<p>Summer 24</p>
+<a href="https://drive.google.com/uc?export=download&id=1JjCeKXTmDhysbeNZBEx9uReWmCMAml4D">Download</a>
+</div>
+</div>
+<!-- BUILDING MATERIAL AND CONSTRUCTION -->
+<h2 style="text-align:center;">First year - second Semester(CE)</h2>
+<h3 style="text-align:center;">BUILDING MATERIAL AND CONSTRUCTION (312338)</h3>
+<div class="container-card">
+<div class="card">
+<h4>BMC Paper 1(312338)</h4>
+<p>Summer 24</p>
+<a href="https://drive.google.com/uc?export=download&id=1WfN_KD8U5rrt2gJfEcd2zr5xvPnSNGqn">Download</a>
+</div>
+<div class="card">
+<h4>BMC Paper 2(312338)</h4>
+<p>Winter 24</p>
+<a href="https://drive.google.com/uc?export=download&id=1TAt3-rVpZnlTdR58MVkll9gVcsg44zDc">Download</a>
+</div>
+<div class="card">
+<h4>BMC Paper 3(312338)</h4>
+<p>Summer 25</p>
+<a href="https://drive.google.com/uc?export=download&id=1V8PfJWckVOjBQ-5GhrCBr7nTrUJY2RD8">Download</a>
+</div>
+<div class="card">
+<h4>BMC Syllabus</h4>
+<p>Subject Code 312338</p>
+<a href="https://drive.google.com/uc?export=download&id=1UEg_PBYtBWowL4QdL1hRw2ZC8CvOL4-Y">Download</a>
+</div>
+</div>
+<!-- MANUFACTURING TECHNOLOGY -->
+<h2 style="text-align:center;">First year - second Semester(ME,MK)</h2>
+<h3 style="text-align:center;">MANUFACTURING TECHNOLOGY (312313)</h3>
+<div class="container-card">
+<div class="card">
+<h4>Manufacturing Technology Paper 1(312313)</h4>
+<p>Summer 25</p>
+<a href="https://drive.google.com/uc?export=download&id=1IlWUQKQvTKCrrqK6bTFqB1zdedrTBnNx">Download</a>
+</div>
+<div class="card">
+<h4>Manufacturing Technology Paper 2(312313)</h4>
+<p>Winter 24</p>
+<a href="https://drive.google.com/uc?export=download&id=1f-dyUzOMBungt7lyRZq6PdX1jQhun15I">Download</a>
+</div>
+<div class="card">
+<h4>Manufacturing Technology Paper 3(312313)</h4>
+<p>Summer 24</p>
+<a href="https://drive.google.com/uc?export=download&id=12X0KoSJ_oof4Srh6rDexKH1HR0dk2LCh">Download</a>
+</div>
+<div class="card">
+<h4>Manufacturing Technology Syllabus</h4>
+<p>Subject Code 312313</p>
+<a href="https://drive.google.com/uc?export=download&id=1GqcCcEL92qmFDviZ9G_UmNuqRsHWB0iQ">Download</a>
+</div>
+</div>
+<!-- ENGINEERING DRAWING -->
+<h2 style="text-align:center;">First year - second Semester(CE,ME,MK)</h2>
+<h3 style="text-align:center;">ENGINEERING DRAWING (312311)</h3>
+<div class="container-card">
+<div class="card">
+<h4>Engineering Drawing Paper 1(312311)</h4>
+<p>Summer 25</p>
+<a href="https://drive.google.com/uc?export=download&id=1GFrhx4mik3Hs3dUqu49OiyegMYWFOvEm">Download</a>
+</div>
+<div class="card">
+<h4>Engineering Drawing Paper 2(312311)</h4>
+<p>Winter 24</p>
+<a href="https://drive.google.com/uc?export=download&id=1Mju2gns2gC7cEoKtRF7il0gtffenkvC5">Download</a>
+</div>
+<div class="card">
+<h4>Engineering Drawing Paper 3(312311)</h4>
+<p>Summer 24</p>
+<a href="https://drive.google.com/uc?export=download&id=1N1Xgb3CuI4yUwraVkdSdECFWwVpDFUlu">Download</a>
+</div>
+<div class="card">
+<h4>Engineering Drawing Syllabus</h4>
+<p>Subject Code 312311</p>
+<a href="https://drive.google.com/uc?export=download&id=19l021bVl970kxh6ee8fY59OXHgd0VW_z">Download</a>
+</div>
+</div>
+<!-- ENGINEERING MECHANICS -->
+<h2 style="text-align:center;">First year - second Semester(ME,MK)</h2>
+<h3 style="text-align:center;">ENGINEERING MECHANICS (312312)</h3>
+<div class="container-card">
+<div class="card">
+<h4>ENGINEERING MECHANICS Paper 1(312312)</h4>
+<p>Summer 24</p>
+<a href="https://drive.google.com/uc?export=download&id=15N27zhvxNWPq-G14Q56ENh7Q5tX4H3eq">Download</a>
+</div>
+<div class="card">
+<h4>ENGINEERING MECHANICS Paper 2(312312)</h4>
+<p>Winter 24</p>
+<a href="https://drive.google.com/uc?export=download&id=1A-_ZH5adX4_0OROeHK_3ZojqopJ-hriq">Download</a>
+</div>
+<div class="card">
+<h4>ENGINEERING MECHANICS Paper 3(312312)</h4>
+<p>Summer 25</p>
+<a href="https://drive.google.com/uc?export=download&id=1SYi-eqFnYAht6PBX7SXfsc7tu7tDW0m9">Download</a>
+</div>
+<div class="card">
+<h4>ENGINEERING MECHANICS Syllabus</h4>
+<p>Subject Code 312312</p>
+<a href="https://drive.google.com/uc?export=download&id=1v30JrCePTSFug1YLg7Sh8Yi8wCzm3F9h">Download</a>
+</div>
+</div>
+<!-- FUNDAMENTAL OF ELECTRICAL ENGINEERING (FEE) -->
+<h2 style="text-align:center;">First Year – Semester(EE Only)</h2>
+<h3 style="text-align:center;">FUNDAMENTAL OF ELECTRICAL ENGINEERING (FEE) - 312310</h3>
+<div class="container-card">
+<div class="card">
+<h4>FEE -312310 Paper 1</h4>
+<p>Summer 25</p>
+<a href="https://drive.google.com/uc?export=download&id=1fQrqtODM-Ac-3JfO42qohBJnZ3tsvks7">Download</a>
+</div>
+<div class="card">
+<h4>FEE 312310 Paper 2</h4>
+<p>Summer 24</p>
+<a href="https://drive.google.com/uc?export=download&id=14CVnJo6k-kaiEEIn-C-7CIv_NC2tMO8T">Download</a>
+</div>
+<div class="card">
+<h4>FEE 312310 Paper 3</h4>
+<p>Winter 24</p>
+<a href="https://drive.google.com/uc?export=download&id=1qatzzA7HNaCnGOx5FrZ3-GJUdhWDhqyk">Download</a>
+</div>
+<div class="card">
+<h4>FEE Syllabus</h4>
+<p>Subject Code 312310</p>
+<a href="https://drive.google.com/uc?export=download&id=1tTNyRq3F9gA-BifYR_QQGVFfQvaIXdVh">Download</a>
+</div>
+</div>
+<!-- Elements of Electrical Engineering (EEE) -->
+<h2 style="text-align:center;">First Year – Semester 2(EJ)</h2>
+<h3 style="text-align:center;">Elements of Electrical Engineering EEE (312315)</h3>
+<div class="container-card">
+<div class="card">
+<h4>EEE 312315 Paper 1</h4>
+<p>Summer 24</p>
+<a href="https://drive.google.com/uc?export=download&id=1SLXXtLdlTXrSyjZfhSImSMXnYGGQkAr8">Download</a>
+</div>
+<div class="card">
+<h4>EEE 312315 Paper 2</h4>
+<p>Winter 24</p>
+<a href="https://drive.google.com/uc?export=download&id=1Z3kn8iQtYJW4MqpsWEZTkXD_cHzE54oK">Download</a>
+</div>
+<div class="card">
+<h4>EEE 312315 Paper 3</h4>
+<p>Summer 25</p>
+<a href="https://drive.google.com/uc?export=download&id=1hc7sXoo7Ii-ddbl-j4HZ5MwJSIWq5jmi">Download</a>
+</div>
+</div>
+<!-- Basic Electronic Papers -->
+<h2 style="text-align:center;">First Year – Semester 2(EJ)</h2>
+<h3 style="text-align:center;">Basic Electronic (BEL 312314)</h3>
+<div class="container-card" id="belPapers">
+<div class="card">
+<h4>BEL 312314 Paper 1</h4>
+<p>Summer 25</p>
+<a href="https://drive.google.com/uc?export=download&id=1ylxcTxVrjXldwqV0tYw0S8-KawkEj3HY">Download</a>
+</div>
+<div class="card">
+<h4>BEL 312314 Paper 2</h4>
+<p>Winter 24</p>
+<a href="https://drive.google.com/uc?export=download&id=1uMxiqTEqSfkv2ZYBR0V8r65vfTjynQRJ">Download</a>
+</div>
+<div class="card">
+<h4>BEL 312314 Paper 3</h4>
+<p>Summer 23</p>
+<a href="https://drive.google.com/uc?export=download&id=1sSDuzTLnYOEofj5xc8B-xkYLmGxbo5R4">Download</a>
+</div>
+</div>
+</div>
+<!-- Profile -->
+<div class="profile">
+<h3>Manoj Jadhav</h3>
+<p>Email: 0404manojjadhav@gmail.com</p>
+<p>Mobile: 7499454289</p>
+<p>linkedin: <a href="https://www.linkedin.com/in/manoj-jadhav-5109083a2" target="_blank">Profile Link</a></p>
+</div>
+<footer>
+<p>Created by Manoj Jadhav</p>
+</footer>
+</div>
+<script>
+function register(){
+  let u=document.getElementById("newUser").value;
+  let p=document.getElementById("newPass").value;
+  if(u=="" || p==""){document.getElementById("msg").innerText="Enter both username & password";return;} localStorage.setItem("username",u); localStorage.setItem("password",p); document.getElementById("msg").innerText="Account Created! Please Login.";  setTimeout(()=>{document.getElementById("registerPage").style.display="none";document.getElementById("loginPage").style.display="flex";},1000);
+}
+function login(){
+  let u=document.getElementById("user").value;
+  let p=document.getElementById("pass").value;
+  let savedUser=localStorage.getItem("username");
+  let savedPass=localStorage.getItem("password");
+  if(u===savedUser && p===savedPass){  document.getElementById("loginPage").style.display="none";
+    document.getElementById("site").style.display="block";
+    document.getElementById("error").innerText=""; 
+  } else { document.getElementById("error").innerText="Wrong username or password! Please Retype.";
+    document.getElementById("user").value = ""; 
+    document.getElementById("pass").value = "";
+    document.getElementById("user").focus();
+  }
+}
+
+// Flexible search: shows even 2-3 letter match
+function searchAllPapers(){
+  let input=document.getElementById("commonSearch").value.toLowerCase().trim();
+  let cards=document.querySelectorAll(".card");
+  let found=false;
+
+  if(input.length < 2){
+    // show all if <2 letters typed
+    cards.forEach(card=>card.style.display="block");
+    document.getElementById("noResultsAll").style.display="none";
+    return;
+  }
+
+  cards.forEach(card=>{
+    let text=card.innerText.toLowerCase();
+    if(text.includes(input)){
+      card.style.display="block";
+      found=true;
+    } else {
+      card.style.display="none";
+    }
+  });
+
+  document.getElementById("noResultsAll").style.display = found ? "none" : "block";
+}
+
+</script>
+</body>
+</html
